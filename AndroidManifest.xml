@@ -1,0 +1,19 @@
+<manifest package="com.example.fakecamera" xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-permission android:name="android.permission.CAMERA"/>
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <application android:label="FakeCameraXposed" android:allowBackup="false">
+        <activity android:name="com.example.fakecamera.PreviewActivity" android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity android:name="com.example.fakecamera.SettingsActivity" android:exported="true" />
+    <meta-data android:name="xposedmodule" android:value="true" />
+    <meta-data android:name="xposeddescription" android:value="Fake Camera hook" />
+    <meta-data android:name="xposedminversion" android:value="93" />
+    <!-- Keep xposed_module.xml as a resource too for managers that read it from resources -->
+    <meta-data android:name="xposedmodule_resource" android:resource="@xml/xposed_module" />
+        <receiver android:name="com.example.fakecamera.DummyReceiver" android:exported="false" />
+    </application>
+</manifest>

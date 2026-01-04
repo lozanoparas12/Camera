@@ -1,0 +1,8 @@
+cmake_minimum_required(VERSION 3.18)
+project(native_bridge)
+add_library(native_bridge SHARED native_bridge.cpp)
+find_library(log-lib log)
+find_library(android-lib android)
+find_library(EGL-lib EGL)
+find_library(GLESv3-lib GLESv3)
+target_link_libraries(native_bridge ${log-lib} ${android-lib} ${EGL-lib} ${GLESv3-lib})

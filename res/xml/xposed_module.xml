@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<module xmlns:android="http://schemas.android.com/apk/res/android"
+    android:versionCode="1"
+    android:versionName="1.0">
+
+    <id>com.example.fakecamera</id>
+    <name>Fake Camera Xposed</name>
+    <author>Example</author>
+    <description>Fake camera module that supplies RTSP stream as a camera source.</description>
+    <!-- Helpful metadata for module managers -->
+    <minSdk>24</minSdk>
+    <maxSdk>34</maxSdk>
+    <supportedArch>arm64-v8a,armeabi-v7a,x86,x86_64</supportedArch>
+</module>
